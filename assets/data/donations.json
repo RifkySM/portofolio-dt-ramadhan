@@ -1,0 +1,22 @@
+[
+    {
+        "title" : "Berbagi Al Qur'an",
+        "api_url" :"https://api.dtpeduli.org/cf/detail/593",
+        "url": "https://dtpeduli.org/berbagiquran"
+    },
+    {
+        "title" : "Beasiswa Hafidz Qur'an",
+        "api_url" :"https://api.dtpeduli.org/cf/detail/594",
+        "url": "https://dtpeduli.org/beasiswahafidzquran"
+    },
+    {
+        "title" : "Ramadhan Untuk Palestina",
+        "api_url" :"https://api.dtpeduli.org/cf/detail/592",
+        "url": "https://dtpeduli.org/ramadhanuntukpalestina"
+    },
+    {
+        "title" : "Berbagi Paket Buka Puasa",
+        "api_url" :"https://api.dtpeduli.org/cf/detail/591",
+        "url": "https://dtpeduli.org/berbagibukapuasa"
+    }
+]
