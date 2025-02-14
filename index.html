@@ -141,6 +141,57 @@
         height: 100%;
         background: rgba(139, 128, 128, 0.5); /* Adjust opacity as needed */
       }
+      .two-lines {
+        display: -webkit-box;
+        -webkit-line-clamp: 2; /* Limit to 2 lines */
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis; /* Adds '...' for overflow */
+        max-width: 100%; /* Ensure it fits the container */
+        white-space: normal;
+      }
+
+      .skeleton-loader {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .skeleton-box {
+        height: 20px;
+        /* Adjust height as needed */
+        background-color: #e0e0e0;
+        /* Light gray background */
+        border-radius: 4px;
+        /* Rounded corners */
+        position: relative;
+        overflow: hidden;
+      }
+
+      .skeleton-box::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.2) 25%,
+          rgba(255, 255, 255, 0.5) 50%,
+          rgba(255, 255, 255, 0.2) 75%
+        );
+        animation: loading 1.5s infinite;
+      }
+
+      @keyframes loading {
+        0% {
+          left: -100%;
+        }
+
+        100% {
+          left: 100%;
+        }
+      }
     </style>
   </head>
 
@@ -532,148 +583,12 @@
             id="donationSlider1"
             data-slider-options='{"breakpoints":{"0":{"slidesPerView":1},"576":{"slidesPerView":"1"},"768":{"slidesPerView":"2"},"992":{"slidesPerView":"2"},"1200":{"slidesPerView":"4"}}, "autoHeight": "true"}'
           >
-            <div class="swiper-wrapper">
-              <div class="swiper-slide">
-                <div class="donation-card" data-theme-color="">
-                  <div
-                    class="donation-card-shape"
-                    data-mask-src="assets/img/donation/donation-card-bg-shape1-1.png"
-                  ></div>
-                  <div class="box-thumb">
-                    <img
-                      src="assets/img/new-img/new-donation/LAYOUT DEKSTOP 4 PART 1.webp"
-                      alt="image"
-                    />
-                    <div class="donation-card-tag">85%</div>
-                  </div>
-                  <div class="box-content">
-                    <h3 class="box-title">
-                      <a href="blog-details.html">Berbagi Al-Quran</a>
-                    </h3>
-                    <div class="donation-card_progress-wrap">
-                      <div class="progress">
-                        <div class="progress-bar" style="width: 85%"></div>
-                      </div>
-                      <div class="donation-card_progress-content">
-                        <span class="donation-card_raise">Raised - 5M</span>
-                        <span class="donation-card_goal">Goal - $10M</span>
-                      </div>
-                    </div>
-                    <a href="blog-details.html" class="th-btn style6"
-                      >Donate Now <i class="fas fa-arrow-up-right ms-2"></i
-                    ></a>
-                  </div>
-                </div>
-              </div>
-
-              <div class="swiper-slide">
-                <div
-                  class="donation-card"
-                  data-theme-color="var(--theme-color2)"
-                >
-                  <div
-                    class="donation-card-shape"
-                    data-mask-src="assets/img/donation/donation-card-bg-shape1-1.png"
-                  ></div>
-                  <div class="box-thumb">
-                    <img
-                      src="assets/img/new-img/new-donation/LAYOUT DEKSTOP 4 PART 2-2.webp"
-                      alt="image"
-                    />
-                    <div class="donation-card-tag">85%</div>
-                  </div>
-                  <div class="box-content">
-                    <h3 class="box-title">
-                      <a href="blog-details.html"
-                        >Give health support for every homeless poor children</a
-                      >
-                    </h3>
-                    <div class="donation-card_progress-wrap">
-                      <div class="progress">
-                        <div class="progress-bar" style="width: 85%"></div>
-                      </div>
-                      <div class="donation-card_progress-content">
-                        <span class="donation-card_raise">Raised - 5M</span>
-                        <span class="donation-card_goal">Goal - $10M</span>
-                      </div>
-                    </div>
-                    <a href="blog-details.html" class="th-btn style6"
-                      >Donate Now <i class="fas fa-arrow-up-right ms-2"></i
-                    ></a>
-                  </div>
-                </div>
-              </div>
-
-              <div class="swiper-slide">
-                <div class="donation-card" data-theme-color="#FF5528">
-                  <div
-                    class="donation-card-shape"
-                    data-mask-src="assets/img/donation/donation-card-bg-shape1-1.png"
-                  ></div>
-                  <div class="box-thumb">
-                    <img
-                      src="assets/img/new-img/new-donation/LAYOUT DEKSTOP 4 PART 2.webp"
-                      alt="image"
-                    />
-                    <div class="donation-card-tag">85%</div>
-                  </div>
-                  <div class="box-content">
-                    <h3 class="box-title">
-                      <a href="blog-details.html">Beasiswa Hafidz Qur'an</a>
-                    </h3>
-                    <div class="donation-card_progress-wrap">
-                      <div class="progress">
-                        <div class="progress-bar" style="width: 85%"></div>
-                      </div>
-                      <div class="donation-card_progress-content">
-                        <span class="donation-card_raise">Raised - 5M</span>
-                        <span class="donation-card_goal">Goal - $10M</span>
-                      </div>
-                    </div>
-                    <a href="blog-details.html" class="th-btn style6"
-                      >Donate Now <i class="fas fa-arrow-up-right ms-2"></i
-                    ></a>
-                  </div>
-                </div>
-              </div>
-
-              <div class="swiper-slide">
-                <div class="donation-card" data-theme-color="">
-                  <div
-                    class="donation-card-shape"
-                    data-mask-src="assets/img/donation/donation-card-bg-shape1-1.png"
-                  ></div>
-                  <div class="box-thumb">
-                    <img
-                      src="assets/img/new-img/new-donation/LAYOUT DEKSTOP 4 PART 3.webp"
-                      alt="image"
-                    />
-                    <div class="donation-card-tag">85%</div>
-                  </div>
-                  <div class="box-content">
-                    <h3 class="box-title">
-                      <a href="blog-details.html">Berbagi paket buka puasa</a>
-                    </h3>
-                    <div class="donation-card_progress-wrap">
-                      <div class="progress">
-                        <div class="progress-bar" style="width: 80%"></div>
-                      </div>
-                      <div class="donation-card_progress-content">
-                        <span class="donation-card_raise">Raised - 5M</span>
-                        <span class="donation-card_goal">Goal - $10M</span>
-                      </div>
-                    </div>
-                    <a href="blog-details.html" class="th-btn style6"
-                      >Donate Now <i class="fas fa-arrow-up-right ms-2"></i
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <div class="swiper-wrapper" id="donations_slider"></div>
           </div>
         </div>
       </div>
     </section>
+
     <!--==============================Cta Area  ==============================-->
     <section
       class="cta-area-2 space overflow-hidden bg-theme-dark"
@@ -882,7 +797,7 @@
       </div>
     </div>
 
-    <!--============================== Project Area  ==============================-->
+    <!--============================== Gallery Area  ==============================-->
     <section class="overflow-hidden" style="margin-top: 100px">
       <div
         class="project-wrap1 space th-radius overflow-hidden"
@@ -912,29 +827,7 @@
               id="ProjectSlider1"
               data-slider-options='{"breakpoints":{"0":{"slidesPerView":1},"576":{"slidesPerView":"1"},"768":{"slidesPerView":"2"},"992":{"slidesPerView":"2"},"1200":{"slidesPerView":"3"}}}'
             >
-              <div class="swiper-wrapper">
-                <!-- Single Item -->
-                <div class="swiper-slide">
-                  <div class="project-card">
-                    <div class="project-img">
-                      <img
-                        src="assets/img/project/project_1_1.png"
-                        alt="project image"
-                      />
-                    </div>
-                    <div class="project-content">
-                      <div
-                        class="project-card-bg-shape"
-                        data-mask-src="assets/img/shape/project-card-bg-shape1-1.png"
-                      ></div>
-                      <h3 class="project-title">
-                        <a href="project-details.html">Compassion Connect</a>
-                      </h3>
-                      <p class="project-subtitle">Stronger Community</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <div class="swiper-wrapper" id="gallery_slider"></div>
             </div>
           </div>
         </div>
@@ -1633,6 +1526,8 @@
     <!-- Isotope Filter -->
     <script src="assets/js/imagesloaded.pkgd.min.js"></script>
     <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/sections/donations.js"></script>
+    <script src="assets/js/sections/galleries.js"></script>
 
     <!-- Main Js File -->
     <script src="assets/js/main.js"></script>
@@ -1646,6 +1541,8 @@
           });
         });
       });
+
+      $(function () {});
     </script>
   </body>
 </html>

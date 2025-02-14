@@ -1,0 +1,47 @@
+[
+    {
+        "title" : "Berbagi Bingkisan Lebaran",
+        "description" : "Persiapan untuk pembagian bingkisan untuk lebaran",
+        "image" : "assets/img/new-img/galleries/bingkisan/persiapan.jpg"
+    },
+    {
+        "title" : "Berbagi Bingkisan Lebaran",
+        "description" : "Proses pembagian bingkisan untuk lebaran",
+        "image" : "assets/img/new-img/galleries/bingkisan/pembagian.jpg"
+    },
+    {
+        "title" : "Berbagi makanan untuk berbuka puasa",
+        "description" : "",
+        "image" : "assets/img/new-img/galleries/paket_buka/foto_bersama.jpg"
+    },
+    {
+        "title" : "Berbagi makanan untuk berbuka puasa",
+        "description" : "",
+        "image" : "assets/img/new-img/galleries/paket_buka/foto_anak.jpg"
+    },
+    {
+        "title" : "Donasi untuk Palestina",
+        "description" : "",
+        "image" : "assets/img/new-img/galleries/palestine/buka_puasa.jpg"
+    },
+    {
+        "title" : "Donasi untuk Palestina",
+        "description" : "",
+        "image" : "assets/img/new-img/galleries/palestine/santunan.jpg"
+    },
+    {
+        "title" : "Donasi untuk Palestina",
+        "description" : "",
+        "image" : "assets/img/new-img/galleries/palestine/lebaran.jpg"
+    },
+    {
+        "title" : "Wakaf Al-Qur'an",
+        "description" : "",
+        "image" : "assets/img/new-img/galleries/wakaf/foto_anak.jpg"
+    },
+    {
+        "title" : "Wakaf Al-Qur'an",
+        "description" : "",
+        "image" : "assets/img/new-img/galleries/wakaf/baca_quran.jpg"
+    }
+]
