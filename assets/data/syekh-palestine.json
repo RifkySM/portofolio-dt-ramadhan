@@ -1,0 +1,27 @@
+[
+    {
+        "image" : "assets/img/new-img/syekh-palestine/AbedollahAliJomaa.webp",
+        "name" : "Abdoellah Ali Jomaa",
+        "title" : "Syekh Palestine"
+    },
+    {
+        "image" : "assets/img/new-img/syekh-palestine/MohammadIbrahimAlHanafi.webp",
+        "name" : "Mohammad Ibrahim Al-Hanafi",
+        "title" : "Syekh Palestine"
+    },
+    {
+        "image" : "assets/img/new-img/syekh-palestine/MohammadIssaAlHanafi.webp",
+        "name" : "Mohammad Issa Al-Hanafi",
+        "title" : "Syekh Palestine"
+    },
+    {
+        "image" : "assets/img/new-img/syekh-palestine/Mohammad Osama Al-Othman.webp",
+        "name" : "Mohammad Osama Al-Othman",
+        "title" : "Syekh Palestine"
+    },
+    {
+        "image" : "assets/img/new-img/syekh-palestine/MostafaYounesAlHussein.webp",
+        "name" : "Mostafa Younes Al Hussein",
+        "title" : "Syekh Palestine"
+    }
+]

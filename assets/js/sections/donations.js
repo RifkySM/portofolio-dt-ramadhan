@@ -5,10 +5,23 @@ function renderCardDonation(img_thumbnail, title, progress_percent, raised_fund,
     progress_percent = progress_percent.toFixed(2) || 0;
     raised_fund = formatIDR(raised_fund);
     target_fund = formatIDR(target_fund);
+    
+    var color;
+    var danger_color = "--theme-color: #FF5528;";
+    var warning_color = "--theme-color: var(--theme-color2);";
+
+    if (progress_percent >= 70) {
+        color = null;
+    }else if (progress_percent >= 30) {
+        color = warning_color;
+    }else {
+        color = danger_color;
+    }
+
     var card =
         `
          <div class="swiper-slide">
-            <div class="donation-card" data-theme-color="">
+            <div class="donation-card" style="${color}">
                 <div class="box-thumb">
                 <img
                     src="${img_thumbnail}"
@@ -18,7 +31,7 @@ function renderCardDonation(img_thumbnail, title, progress_percent, raised_fund,
                 </div>
                 <div class="box-content">
                 <h3 class="box-title" style="height:68px">
-                    <a href="blog-details.html" class="two-lines">${title}</a>
+                    <a href="${url}" target="_blank" class="two-lines">${title}</a>
                 </h3>
                 <div class="donation-card_progress-wrap">
                     <div class="progress">
@@ -42,15 +55,12 @@ $(function () {
 fetch('assets/data/donations.json')
     .then(response => response.json())  
     .then(data => {
-        // console.log(data);
-        // return;
         $('#donations_slider').empty();
         $.each(data, function (index, value) { 
             $.ajax({
                 type: "get", 
                 url: value.api_url,
                 success: function (response) {
-                    console.log(response);
                     var card = renderCardDonation(
                         response.IMAGE,
                         value.title,

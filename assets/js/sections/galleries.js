@@ -23,7 +23,6 @@ function renderCardGallery(title, description, image) {
         </div>
         `;
     return card;
-    
 }
 $(document).ready(function () {
     fetch('assets/data/galleries.json')
