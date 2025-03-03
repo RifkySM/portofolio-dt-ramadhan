@@ -11,7 +11,7 @@ var renderCardService = (icon, title, description, link) =>{
             </div>
             <div class="box-content" >
             <h3 class="box-title mt-30" style="height: 68px">
-                <a href="about.html">${title}</a>
+                <a href="${link}">${title}</a>
             </h3>
             <p class="box-text" style="height: 200px">
                 ${description}

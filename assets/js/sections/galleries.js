@@ -15,7 +15,7 @@ function renderCardGallery(title, description, image) {
                 data-mask-src="assets/img/shape/project-card-bg-shape1-1.png"
                 ></div>
                 <h3 class="project-title">
-                <a href="#">${title}</a>
+                <a disabled>${title}</a>
                 </h3>
                 <p class="project-subtitle">${description}</p>
             </div>

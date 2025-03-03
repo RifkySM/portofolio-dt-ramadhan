@@ -10,7 +10,7 @@ var renderCardSyekhPalestine = (image, Name, title) => {
             </div>
             <div class="team-card-content">
             <h3 class="box-title" style="height: 68px">
-                <a href="team-details.html">${Name}</a>
+                <a disabled>${Name}</a>
             </h3>
             <span class="team-desig">${title}</span>
             </div>
